@@ -1,7 +1,9 @@
 {
-  "name": "language",
+  "name": "polyglot-learn",
   "private": true,
-  "version": "0.0.0",
+  "version": "1.0.0",
+  "description": "Interactive language learning platform for German, English, Dutch, and Finnish (A1-B2 levels)",
+  "author": "PolyGlot Learn",
   "type": "module",
   "scripts": {
     "dev": "vite",
